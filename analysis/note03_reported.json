@@ -1,0 +1,49 @@
+{
+  "_source": "Values as printed in Technical Note 03 (Woollard, October 2026): abstract, Sections 2-4 and Appendices A-D. Used only to compare against values recomputed from data/; never used to compute anything. Shares are printed in the note as fractions k/n; they are compared here as integer numerators and denominators. Decimal values keep the note's printed precision.",
+  "collection_streams": {"curated developer campaigns": 24, "targeted incident gaps": 18, "broader incident search": 131, "OWASP-derived or prior curated records": 14, "2024 registers": 58},
+  "disposition": {"candidate records": 245, "duplicate records": 30, "other context exclusions": 35, "research demonstrations": 56, "in-sandbox evaluation behavior": 15, "lower-confidence real-world events": 22, "core included events": 87, "core independent campaigns": 72, "core shared-root-cause units": 68, "core events in agent-acted boundary comparison": 46},
+  "core_events_outside_window": 5,
+  "definitions": {
+    "P1_all_candidates": [245, 57, 35],
+    "P2_core_events": [87, 36, 20],
+    "P3_core_campaigns": [72, 24, 20],
+    "P4_confirmed_real_world": [70, 32, 17],
+    "P5_excl_lab_origin": [52, 2, 20],
+    "P6_excl_demonstrations": [124, 40, 22],
+    "P7_high_confidence": [75, 31, 19],
+    "P8_excl_retrospective": [77, 26, 20],
+    "P9_core_root_causes": [68, 20, 20],
+    "S2_excl_openai_lab_origin": [62, 12, 20],
+    "S3_excl_first_disclosed_by_openai": [68, 18, 20]
+  },
+  "boundary": {
+    "lab_offensive_cyber": [16, 15, 4],
+    "lab_non_cyber": [16, 12, 1],
+    "lab_task_not_stated": [3, 3, 1],
+    "lab_all": [35, 30, 6],
+    "user_deployed": [11, 1, 10]
+  },
+  "source_concentration": {
+    "lab campaigns": 23,
+    "lab events with OpenAI-operated agents": 25,
+    "lab events first disclosed by OpenAI": 19,
+    "non-cyber lab events with OpenAI-operated agents": 15,
+    "lab events after excluding OpenAI-operated": 10,
+    "lab campaigns after excluding OpenAI-operated": 9,
+    "lab outward after excluding OpenAI-operated": 10,
+    "user outward after excluding OpenAI-operated (of 11)": 1,
+    "non-cyber lab events after excluding OpenAI-operated": 1,
+    "lab events after excluding first OpenAI disclosures": 16,
+    "lab outward after excluding first OpenAI disclosures": 15
+  },
+  "boundary_sensitivity": {
+    "direct-only lab outward (of 35)": 25,
+    "direct-only user outward (of 11)": 1,
+    "coder-2 substituted lab outward (of 35)": 32,
+    "coder-2 substituted user outward (of 11)": 1,
+    "leave-one-campaign-out lab outward share, min": "0.833",
+    "leave-one-campaign-out lab outward share, max": "0.882"
+  },
+  "specification_curve": {"specifications": 192, "malicious_operator_misuse": 115, "research_demonstration": 44, "autonomous_objective_pursuit": 27, "agent_operational_failure": 6, "lab-excluded specifications with misuse on top (of 96)": 96},
+  "pilot": {"environment agreement (of 15)": 14, "environment kappa": "0.914", "outward agreement (of 15)": 12, "outward kappa": "0.595", "principal-authority kappa": "0.444"}
+}

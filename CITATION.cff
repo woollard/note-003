@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+message: >-
+  If you use this repository, please cite the technical note it accompanies
+  (preferred citation below). If you use the incident data, please also cite
+  the agent-security-measurement dataset, from which the data are reused.
+type: software
+title: >-
+  Technical Note 03 research artifact: What Counts as an Agent Security
+  Failure? Population Definitions and Trust Boundaries in Reported AI Agent
+  Incidents
+abstract: >-
+  Privacy-reviewed incident corpus (245 candidate records; 87 core events in
+  72 campaigns and 68 shared root causes), classification and trust-boundary
+  annotations, second-coder pilot, codebook and methodology, and the frozen
+  TN03-v1 analysis rules, reproducing the population-definition,
+  trust-boundary, source-concentration and sensitivity results of Technical
+  Note 03 offline. The data are a curated collection of public disclosures,
+  not a representative sample of deployed AI agents or incidents.
+authors:
+  - family-names: Woollard
+    given-names: David M.
+repository-code: "https://github.com/woollard/note-003"
+license:
+  - Apache-2.0
+  - MIT
+  - CC-BY-4.0
+version: 1.0.0
+keywords:
+  - experimental-notes
+  - AI agents
+  - AI security
+  - incident data
+  - measurement
+  - trust boundaries
+preferred-citation:
+  type: report
+  title: "What Counts as an Agent Security Failure? Population Definitions and Trust Boundaries in Reported AI Agent Incidents"
+  authors:
+    - family-names: Woollard
+      given-names: David M.
+      affiliation: Standard AI
+  collection-title: Technical Notes
+  number: "03"
+  year: 2026
+  month: 10
+  url: "https://labs.standard.ai/notes/Note-03.pdf"
+references:
+  - type: data
+    title: "agent-security-measurement: a source-verified database of publicly disclosed AI agent security incidents"
+    authors:
+      - family-names: Woollard
+        given-names: David M.
+    version: "0.1.0"
+    repository-code: "https://github.com/woollard/agent-security-measurement"
+    license:
+      - MIT
+      - CC-BY-4.0

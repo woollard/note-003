@@ -1,0 +1,2 @@
+# No third-party packages are required.
+# Every script in analysis/ and tests/ uses only the Python standard library (Python >= 3.9).

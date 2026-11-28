@@ -1,0 +1,19 @@
+# Analysis output (python3 analysis/reproduce_note.py; analysis/analyze.py --out output)
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Never commit private review material (carried over from agent-security-measurement)
+private/
+*.private.*
+docs/redaction_log.csv

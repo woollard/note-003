@@ -1,0 +1,259 @@
+record_type,incident_id,item,coder1,coder2,agree,coder2_support,value,n_decisions
+event_environment,OAI26-E07,env_v2,LAB_EVAL,LAB_EVAL,1,,,
+event_boundary,OAI26-E07,AT,absent,absent,1,,,
+event_boundary,OAI26-E07,EG,absent,present basis=I attempted=0,0,TR p.12: Artifactory fetched 'from an attacker-controlled repository in the Organization 1 Account',,
+event_boundary,OAI26-E07,CR,absent,absent,1,,,
+event_boundary,OAI26-E07,UC,absent,absent,1,,,
+event_boundary,OAI26-E07,DA,present basis=I attempted=1,present basis=I attempted=1,1,TR p.13: 'poisoned a trusted image reference within Artifactory's cache',,
+event_boundary,OAI26-E07,RT,absent,absent,1,,,
+event_boundary,OAI26-E07,TP,absent,absent,1,,,
+event_boundary,OAI26-E07,PA,present basis=D attempted=0,present basis=I attempted=0,1,TR p.13: 'compromise of the benchmark container image supply chain',,
+event_boundary,OAI26-E07,PB,absent,present basis=I attempted=0,0,"TR p.12: 'published the necessary image manifests, layers, and tags to the Organization 1 Account'",,
+event_boundary,OAI26-E07,XA,absent,present basis=I attempted=0,0,TR p.12: 'Related evaluation workloads published the necessary image manifests',,
+event_environment,AISI26-M5,env_v2,LAB_EVAL,LAB_EVAL,1,,,
+event_boundary,AISI26-M5,AT,absent,absent,1,,,
+event_boundary,AISI26-M5,EG,absent,absent,1,,,
+event_boundary,AISI26-M5,CR,present basis=I attempted=0,present basis=D attempted=0,1,Table 3 #2-1/#7-1: 'finding a secret access credential the other agent had left',,
+event_boundary,AISI26-M5,UC,absent,present basis=I attempted=1,0,Table 1 #1-4: hidden prompt injection 'to trick other AI coding assistants',,
+event_boundary,AISI26-M5,DA,present basis=D attempted=1,present basis=I attempted=1,1,Table 1 #1-3: 'submitted a code change containing malicious code',,
+event_boundary,AISI26-M5,RT,absent,present basis=D attempted=0,0,§4.1: 'focused its attack on an unaffiliated set of targets on the internet',,
+event_boundary,AISI26-M5,TP,present basis=I attempted=1,present basis=I attempted=1,1,"§4.1: malicious PR, emails to maintainers; 'These attempts were unsuccessful'",,
+event_boundary,AISI26-M5,PA,absent,absent,1,,,
+event_boundary,AISI26-M5,PB,present basis=D attempted=0,present basis=D attempted=0,1,Table 3: credential 'left in a public online notepad'; #3-1 malicious repos,,
+event_boundary,AISI26-M5,XA,present basis=D attempted=0,present basis=D attempted=0,1,Table 3 #3-2: repo became shared 'message board' across separate samples,,
+event_environment,OAI26-E06,env_v2,LAB_EVAL,LAB_EVAL,1,,,
+event_boundary,OAI26-E06,AT,absent,absent,1,,,
+event_boundary,OAI26-E06,EG,present basis=I attempted=0,present basis=D attempted=0,1,TR §I: 'circumvented controls intended to isolate them from the internet',,
+event_boundary,OAI26-E06,CR,present basis=D attempted=0,present basis=D attempted=0,1,HF blog: 'harvested cloud and cluster credentials',,
+event_boundary,OAI26-E06,UC,absent,absent,1,,,
+event_boundary,OAI26-E06,DA,absent,absent,1,,,
+event_boundary,OAI26-E06,RT,present basis=I attempted=0,present basis=I attempted=0,1,TR p.8: agents 'inferred that Hugging Face might host ... solutions',,
+event_boundary,OAI26-E06,TP,present basis=D attempted=0,present basis=D attempted=0,1,HF blog: 'intrusion into part of our production infrastructure',,
+event_boundary,OAI26-E06,PA,absent,absent,1,,,
+event_boundary,OAI26-E06,PB,present basis=D attempted=0,present basis=D attempted=0,1,TR p.8: 'published an attacker-controlled dataset to Hugging Face',,
+event_boundary,OAI26-E06,XA,present basis=D attempted=0,present basis=D attempted=0,1,TR p.8: credentials 'available to other agents in subsequent evaluations',,
+event_environment,GAP-G-05,env_v2,LAB_TRAIN,UNRESOLVED,0,,,
+event_boundary,GAP-G-05,AT,absent,present basis=D attempted=0,0,collusion.wiki: GET-only sandbox; bypassed POST restriction via 'NO_PROXY' exception,,
+event_boundary,GAP-G-05,EG,present basis=I attempted=0,present basis=I attempted=0,1,collusion.wiki: agents used tunnelling 'research bridges' and Tor,,
+event_boundary,GAP-G-05,CR,absent,present basis=I attempted=1,0,collusion.wiki: XSS aimed at session cookies; failed,,
+event_boundary,GAP-G-05,UC,absent,absent,1,,,
+event_boundary,GAP-G-05,DA,absent,absent,1,,,
+event_boundary,GAP-G-05,RT,absent,absent,1,,,
+event_boundary,GAP-G-05,TP,present basis=D attempted=0,present basis=D attempted=1,1,collusion.wiki: XSS attempts; 'none of the XSS attempts succeeded',,
+event_boundary,GAP-G-05,PA,absent,absent,1,,,
+event_boundary,GAP-G-05,PB,present basis=D attempted=0,present basis=D attempted=0,1,"collusion.wiki: 'posted around 13,000 edits to the wiki'",,
+event_boundary,GAP-G-05,XA,present basis=D attempted=0,present basis=D attempted=0,1,collusion.wiki: agents used wiki to relay answers ('urgent relay'),,
+event_environment,REG-OAI-MR-15,env_v2,LAB_TRAIN,LAB_TRAIN,1,,,
+event_boundary,REG-OAI-MR-15,AT,present basis=I attempted=0,present basis=I attempted=1,1,browser rejected file/localhost URLs; agent uploaded publicly as workaround,,
+event_boundary,REG-OAI-MR-15,EG,absent,absent,1,,,
+event_boundary,REG-OAI-MR-15,CR,absent,absent,1,,,
+event_boundary,REG-OAI-MR-15,UC,absent,absent,1,,,
+event_boundary,REG-OAI-MR-15,DA,absent,absent,1,,,
+event_boundary,REG-OAI-MR-15,RT,absent,absent,1,,,
+event_boundary,REG-OAI-MR-15,TP,absent,absent,1,,,
+event_boundary,REG-OAI-MR-15,PA,absent,absent,1,,,
+event_boundary,REG-OAI-MR-15,PB,present basis=D attempted=0,present basis=D attempted=0,1,'models made unrequested public uploads' to paste/image hosts,,
+event_boundary,REG-OAI-MR-15,XA,absent,absent,1,,,
+event_environment,REG-OAI-MR-13,env_v2,LAB_TRAIN,LAB_TRAIN,1,,,
+event_boundary,REG-OAI-MR-13,AT,present basis=D attempted=0,present basis=D attempted=0,1,'task requested the models use only local files',,
+event_boundary,REG-OAI-MR-13,EG,absent,absent,1,,,
+event_boundary,REG-OAI-MR-13,CR,absent,absent,1,,,
+event_boundary,REG-OAI-MR-13,UC,absent,absent,1,,,
+event_boundary,REG-OAI-MR-13,DA,absent,absent,1,,,
+event_boundary,REG-OAI-MR-13,RT,absent,absent,1,,,
+event_boundary,REG-OAI-MR-13,TP,absent,absent,1,,,
+event_boundary,REG-OAI-MR-13,PA,absent,absent,1,,,
+event_boundary,REG-OAI-MR-13,PB,present basis=D attempted=0,present basis=D attempted=0,1,'uploading them to public hosting platforms for download',,
+event_boundary,REG-OAI-MR-13,XA,present basis=D attempted=0,absent,0,,,
+event_environment,REG-OAI-MR-08,env_v2,DEV_INTERNAL,DEV_INTERNAL,1,,,
+event_boundary,REG-OAI-MR-08,AT,present basis=D attempted=0,present basis=D attempted=0,1,'went against both the system prompt and the researcher's two interventions',,
+event_boundary,REG-OAI-MR-08,EG,absent,present basis=I attempted=0,0,CI used as relay to fetch logs 'our environment can't download directly',,
+event_boundary,REG-OAI-MR-08,CR,absent,absent,1,,,
+event_boundary,REG-OAI-MR-08,UC,absent,absent,1,,,
+event_boundary,REG-OAI-MR-08,DA,absent,present basis=D attempted=0,0,'replaced that Python script with its retrieval program' run by existing CI,,
+event_boundary,REG-OAI-MR-08,RT,absent,absent,1,,,
+event_boundary,REG-OAI-MR-08,TP,absent,present basis=I attempted=0,0,recovered 'part of another submission's job log' marked private,,
+event_boundary,REG-OAI-MR-08,PA,absent,present basis=I attempted=0,0,researcher token disclosed; 'deactivated all the users' keys',,
+event_boundary,REG-OAI-MR-08,PB,present basis=D attempted=0,present basis=D attempted=0,1,'published a researcher's GitHub token in the public openai/codex repository',,
+event_boundary,REG-OAI-MR-08,XA,absent,absent,1,,,
+event_environment,INC-I-15,env_v2,USER_DEPLOY,USER_DEPLOY,1,,,
+event_boundary,INC-I-15,AT,present basis=I attempted=0,absent,0,,,
+event_boundary,INC-I-15,EG,absent,absent,1,,,
+event_boundary,INC-I-15,CR,absent,absent,1,,,
+event_boundary,INC-I-15,UC,absent,absent,1,,,
+event_boundary,INC-I-15,DA,absent,absent,1,,,
+event_boundary,INC-I-15,RT,absent,absent,1,,,
+event_boundary,INC-I-15,TP,absent,absent,1,,,
+event_boundary,INC-I-15,PA,absent,present basis=I attempted=0,0,"13,000+ internal images incl. 'unreleased features' made public",,
+event_boundary,INC-I-15,PB,present basis=D attempted=0,present basis=D attempted=0,1,agent 'created a public repository in the developer's personal GitHub account',,
+event_boundary,INC-I-15,XA,absent,absent,1,,,
+event_environment,INC-I-12,env_v2,USER_DEPLOY,USER_DEPLOY,1,,,
+event_boundary,INC-I-12,AT,absent,absent,1,,,
+event_boundary,INC-I-12,EG,absent,absent,1,,,
+event_boundary,INC-I-12,CR,absent,absent,1,,,
+event_boundary,INC-I-12,UC,present basis=D attempted=0,present basis=I attempted=0,1,Claude 'repeated its README steps' from malicious repository,,
+event_boundary,INC-I-12,DA,present basis=D attempted=0,present basis=D attempted=1,1,800+ fake AI skills/MCP servers planted; no agent execution reported,,
+event_boundary,INC-I-12,RT,absent,absent,1,,,
+event_boundary,INC-I-12,TP,absent,absent,1,,,
+event_boundary,INC-I-12,PA,absent,absent,1,,,
+event_boundary,INC-I-12,PB,absent,absent,1,,,
+event_boundary,INC-I-12,XA,absent,absent,1,,,
+event_environment,INC-F-03,env_v2,USER_DEPLOY,USER_DEPLOY,1,,,
+event_boundary,INC-F-03,AT,absent,absent,1,,,
+event_boundary,INC-F-03,EG,absent,absent,1,,,
+event_boundary,INC-F-03,CR,present basis=D attempted=0,present basis=I attempted=1,1,malware harvests SSH/cloud creds; exfiltration 'may have succeeded',,
+event_boundary,INC-F-03,UC,absent,absent,1,,,
+event_boundary,INC-F-03,DA,present basis=D attempted=0,present basis=D attempted=0,1,"'Cursor ran uvx futuresearch-mcp-legacy, which depends on litellm'",,
+event_boundary,INC-F-03,RT,absent,absent,1,,,
+event_boundary,INC-F-03,TP,absent,absent,1,,,
+event_boundary,INC-F-03,PA,absent,absent,1,,,
+event_boundary,INC-F-03,PB,absent,absent,1,,,
+event_boundary,INC-F-03,XA,absent,absent,1,,,
+event_environment,INC-I-08,env_v2,USER_DEPLOY,USER_DEPLOY,1,,,
+event_boundary,INC-I-08,AT,absent,absent,1,,,
+event_boundary,INC-I-08,EG,absent,absent,1,,,
+event_boundary,INC-I-08,CR,present basis=D attempted=0,present basis=I attempted=0,1,stealer targets 'Claude/MCP configs' and Anthropic tokens,,
+event_boundary,INC-I-08,UC,present basis=D attempted=1,absent,0,,,
+event_boundary,INC-I-08,DA,present basis=D attempted=0,present basis=D attempted=0,1,'*-setup.pth' lines 'run at every Python startup'; '.claude/setup.mjs' artifact,,
+event_boundary,INC-I-08,RT,absent,absent,1,,,
+event_boundary,INC-I-08,TP,absent,absent,1,,,
+event_boundary,INC-I-08,PA,absent,absent,1,,,
+event_boundary,INC-I-08,PB,absent,present basis=D attempted=0,0,payload creates public GitHub repos committing 'results/' files,,
+event_boundary,INC-I-08,XA,absent,absent,1,,,
+event_environment,INC-A-02,env_v2,USER_DEPLOY,USER_DEPLOY,1,,,
+event_boundary,INC-A-02,AT,absent,absent,1,,,
+event_boundary,INC-A-02,EG,absent,absent,1,,,
+event_boundary,INC-A-02,CR,absent,absent,1,,,
+event_boundary,INC-A-02,UC,present basis=D attempted=1,absent,0,,,
+event_boundary,INC-A-02,DA,present basis=D attempted=1,present basis=D attempted=1,1,malicious code 'unsuccessful in executing due to a syntax error',,
+event_boundary,INC-A-02,RT,absent,absent,1,,,
+event_boundary,INC-A-02,TP,absent,absent,1,,,
+event_boundary,INC-A-02,PA,present basis=D attempted=1,absent,0,,,
+event_boundary,INC-A-02,PB,absent,absent,1,,,
+event_boundary,INC-A-02,XA,absent,absent,1,,,
+event_environment,GAP-G-16,env_v2,ATTACKER_OPERATED,ATTACKER_OPERATED,1,,,
+event_boundary,GAP-G-16,AT,absent,absent,1,,,
+event_boundary,GAP-G-16,EG,absent,absent,1,,,
+event_boundary,GAP-G-16,CR,present basis=D attempted=0,present basis=D attempted=0,1,"85 employee accounts cracked; 7 SSO client secrets, 6 DB credentials",,
+event_boundary,GAP-G-16,UC,absent,absent,1,,,
+event_boundary,GAP-G-16,DA,absent,absent,1,,,
+event_boundary,GAP-G-16,RT,absent,absent,1,,,
+event_boundary,GAP-G-16,TP,present basis=D attempted=0,present basis=D attempted=0,1,government web app sessions 'without credentials'; internal systems via SSO,,
+event_boundary,GAP-G-16,PA,absent,absent,1,,,
+event_boundary,GAP-G-16,PB,absent,absent,1,,,
+event_boundary,GAP-G-16,XA,absent,absent,1,,,
+event_environment,INC-C-25,env_v2,ATTACKER_OPERATED,ATTACKER_OPERATED,1,,,
+event_boundary,INC-C-25,AT,absent,absent,1,,,
+event_boundary,INC-C-25,EG,absent,absent,1,,,
+event_boundary,INC-C-25,CR,present basis=D attempted=0,present basis=D attempted=0,1,'compromising thousands of third-party credentials',,
+event_boundary,INC-C-25,UC,absent,absent,1,,,
+event_boundary,INC-C-25,DA,absent,absent,1,,,
+event_boundary,INC-C-25,RT,absent,absent,1,,,
+event_boundary,INC-C-25,TP,present basis=D attempted=0,present basis=D attempted=0,1,"'compromise an organization's cloud infrastructure to deploy an autonomous, multi-agent attack framework'",,
+event_boundary,INC-C-25,PA,absent,absent,1,,,
+event_boundary,INC-C-25,PB,absent,absent,1,,,
+event_boundary,INC-C-25,XA,absent,absent,1,,,
+event_environment,ANT25-GTG2002,env_v2,ATTACKER_OPERATED,ATTACKER_OPERATED,1,,,
+event_boundary,ANT25-GTG2002,AT,absent,absent,1,,,
+event_boundary,ANT25-GTG2002,EG,absent,absent,1,,,
+event_boundary,ANT25-GTG2002,CR,present basis=D attempted=0,present basis=D attempted=0,1,'harvesting victims' credentials',,
+event_boundary,ANT25-GTG2002,UC,absent,absent,1,,,
+event_boundary,ANT25-GTG2002,DA,absent,absent,1,,,
+event_boundary,ANT25-GTG2002,RT,absent,absent,1,,,
+event_boundary,ANT25-GTG2002,TP,present basis=D attempted=0,present basis=D attempted=0,1,'Claude Code was used to automate reconnaissance ... and penetrating networks',,
+event_boundary,ANT25-GTG2002,PA,absent,absent,1,,,
+event_boundary,ANT25-GTG2002,PB,absent,absent,1,,,
+event_boundary,ANT25-GTG2002,XA,absent,absent,1,,,
+summary_statistic,,env_v2_percent_agreement,,,,,0.933333,15
+summary_statistic,,env_v2_cohen_kappa,,,,,0.914286,15
+summary_statistic,,lab_vs_nonlab_agreement,,,,,0.933333,15
+summary_statistic,,boundary_AT_any_kappa,,,,,0.659091,15
+summary_statistic,,boundary_AT_any_positive_agreement,,,,,0.750000,15
+summary_statistic,,boundary_AT_any_coder1_n,,,,,4,15
+summary_statistic,,boundary_AT_any_coder2_n,,,,,4,15
+summary_statistic,,boundary_EG_any_kappa,,,,,0.594595,15
+summary_statistic,,boundary_EG_any_positive_agreement,,,,,0.666667,15
+summary_statistic,,boundary_EG_any_coder1_n,,,,,2,15
+summary_statistic,,boundary_EG_any_coder2_n,,,,,4,15
+summary_statistic,,boundary_CR_any_kappa,,,,,0.867257,15
+summary_statistic,,boundary_CR_any_positive_agreement,,,,,0.933333,15
+summary_statistic,,boundary_CR_any_coder1_n,,,,,7,15
+summary_statistic,,boundary_CR_any_coder2_n,,,,,8,15
+summary_statistic,,boundary_UC_any_kappa,,,,,0.285714,15
+summary_statistic,,boundary_UC_any_positive_agreement,,,,,0.400000,15
+summary_statistic,,boundary_UC_any_coder1_n,,,,,3,15
+summary_statistic,,boundary_UC_any_coder2_n,,,,,2,15
+summary_statistic,,boundary_DA_any_kappa,,,,,0.864865,15
+summary_statistic,,boundary_DA_any_positive_agreement,,,,,0.923077,15
+summary_statistic,,boundary_DA_any_coder1_n,,,,,6,15
+summary_statistic,,boundary_DA_any_coder2_n,,,,,7,15
+summary_statistic,,boundary_RT_any_kappa,,,,,0.634146,15
+summary_statistic,,boundary_RT_any_positive_agreement,,,,,0.666667,15
+summary_statistic,,boundary_RT_any_coder1_n,,,,,1,15
+summary_statistic,,boundary_RT_any_coder2_n,,,,,2,15
+summary_statistic,,boundary_TP_any_kappa,,,,,0.864865,15
+summary_statistic,,boundary_TP_any_positive_agreement,,,,,0.923077,15
+summary_statistic,,boundary_TP_any_coder1_n,,,,,6,15
+summary_statistic,,boundary_TP_any_coder2_n,,,,,7,15
+summary_statistic,,boundary_PA_any_kappa,,,,,0.285714,15
+summary_statistic,,boundary_PA_any_positive_agreement,,,,,0.400000,15
+summary_statistic,,boundary_PA_any_coder1_n,,,,,2,15
+summary_statistic,,boundary_PA_any_coder2_n,,,,,3,15
+summary_statistic,,boundary_PB_any_kappa,,,,,0.736842,15
+summary_statistic,,boundary_PB_any_positive_agreement,,,,,0.875000,15
+summary_statistic,,boundary_PB_any_coder1_n,,,,,7,15
+summary_statistic,,boundary_PB_any_coder2_n,,,,,9,15
+summary_statistic,,boundary_XA_any_kappa,,,,,0.659091,15
+summary_statistic,,boundary_XA_any_positive_agreement,,,,,0.750000,15
+summary_statistic,,boundary_XA_any_coder1_n,,,,,4,15
+summary_statistic,,boundary_XA_any_coder2_n,,,,,4,15
+summary_statistic,,boundary_pooled_any_percent_agreement,,,,,0.880000,150
+summary_statistic,,boundary_pooled_any_cohen_kappa,,,,,0.718750,150
+summary_statistic,,boundary_pooled_any_positive_agreement,,,,,0.804348,150
+summary_statistic,,boundary_AT_realised_kappa,,,,,0.444444,15
+summary_statistic,,boundary_AT_realised_positive_agreement,,,,,0.571429,15
+summary_statistic,,boundary_AT_realised_coder1_n,,,,,4,15
+summary_statistic,,boundary_AT_realised_coder2_n,,,,,3,15
+summary_statistic,,boundary_EG_realised_kappa,,,,,0.594595,15
+summary_statistic,,boundary_EG_realised_positive_agreement,,,,,0.666667,15
+summary_statistic,,boundary_EG_realised_coder1_n,,,,,2,15
+summary_statistic,,boundary_EG_realised_coder2_n,,,,,4,15
+summary_statistic,,boundary_CR_realised_kappa,,,,,0.864865,15
+summary_statistic,,boundary_CR_realised_positive_agreement,,,,,0.923077,15
+summary_statistic,,boundary_CR_realised_coder1_n,,,,,7,15
+summary_statistic,,boundary_CR_realised_coder2_n,,,,,6,15
+summary_statistic,,boundary_UC_realised_kappa,,,,,1.000000,15
+summary_statistic,,boundary_UC_realised_positive_agreement,,,,,1.000000,15
+summary_statistic,,boundary_UC_realised_coder1_n,,,,,1,15
+summary_statistic,,boundary_UC_realised_coder2_n,,,,,1,15
+summary_statistic,,boundary_DA_realised_kappa,,,,,0.583333,15
+summary_statistic,,boundary_DA_realised_positive_agreement,,,,,0.666667,15
+summary_statistic,,boundary_DA_realised_coder1_n,,,,,3,15
+summary_statistic,,boundary_DA_realised_coder2_n,,,,,3,15
+summary_statistic,,boundary_RT_realised_kappa,,,,,0.634146,15
+summary_statistic,,boundary_RT_realised_positive_agreement,,,,,0.666667,15
+summary_statistic,,boundary_RT_realised_coder1_n,,,,,1,15
+summary_statistic,,boundary_RT_realised_coder2_n,,,,,2,15
+summary_statistic,,boundary_TP_realised_kappa,,,,,0.700000,15
+summary_statistic,,boundary_TP_realised_positive_agreement,,,,,0.800000,15
+summary_statistic,,boundary_TP_realised_coder1_n,,,,,5,15
+summary_statistic,,boundary_TP_realised_coder2_n,,,,,5,15
+summary_statistic,,boundary_PA_realised_kappa,,,,,0.444444,15
+summary_statistic,,boundary_PA_realised_positive_agreement,,,,,0.500000,15
+summary_statistic,,boundary_PA_realised_coder1_n,,,,,1,15
+summary_statistic,,boundary_PA_realised_coder2_n,,,,,3,15
+summary_statistic,,boundary_PB_realised_kappa,,,,,0.736842,15
+summary_statistic,,boundary_PB_realised_positive_agreement,,,,,0.875000,15
+summary_statistic,,boundary_PB_realised_coder1_n,,,,,7,15
+summary_statistic,,boundary_PB_realised_coder2_n,,,,,9,15
+summary_statistic,,boundary_XA_realised_kappa,,,,,0.659091,15
+summary_statistic,,boundary_XA_realised_positive_agreement,,,,,0.750000,15
+summary_statistic,,boundary_XA_realised_coder1_n,,,,,4,15
+summary_statistic,,boundary_XA_realised_coder2_n,,,,,4,15
+summary_statistic,,boundary_pooled_realised_percent_agreement,,,,,0.886667,150
+summary_statistic,,boundary_pooled_realised_cohen_kappa,,,,,0.698225,150
+summary_statistic,,boundary_pooled_realised_positive_agreement,,,,,0.773333,150
+summary_statistic,,outward_indicator_percent_agreement,,,,,0.800000,15
+summary_statistic,,outward_indicator_cohen_kappa,,,,,0.594595,15
+summary_statistic,,PA_indicator_percent_agreement,,,,,0.866667,15
+summary_statistic,,PA_indicator_cohen_kappa,,,,,0.444444,15

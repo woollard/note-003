@@ -1,0 +1,30 @@
+Technical Note 03 research artifact
+Copyright 2026 David M. Woollard
+
+This repository combines material under three licences. See README.md,
+"License", for the full mapping.
+
+1. Newly published code: Apache License, Version 2.0 (LICENSE)
+     analysis/tn03_analysis.py   (the TN03-v1 frozen analysis rules; first
+                                  published here)
+     analysis/reproduce_note.py
+     tests/
+
+2. Code reused from agent-security-measurement v0.1.0: MIT License
+   (LICENSE-CODE), unchanged
+     analysis/analyze.py
+     analysis/verify.py
+   Copyright (c) 2026 David M. Woollard. These files remain available under
+   the MIT License, as in the earlier release.
+
+3. Dataset annotations and derived tables: Creative Commons Attribution 4.0
+   International (LICENSE-DATA)
+     data/   (reused unchanged from agent-security-measurement v0.1.0)
+     results/ (tables derived from data/ by analysis/tn03_analysis.py)
+   Attribution: David M. Woollard, "agent-security-measurement" dataset,
+   https://github.com/woollard/agent-security-measurement
+
+Third-party material is not licensed by any of the above. This includes the
+reports and other publications identified by URL in data/incidents.csv and
+data/sources.csv, the short verbatim excerpts in data/sources.csv and in
+data/annotations/pilot_coder2.csv, and third-party names and trademarks.
